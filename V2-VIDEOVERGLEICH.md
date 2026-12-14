@@ -430,8 +430,9 @@ vom 30.09. bleibt die Basis; die Punkte werden einzeln mit dem Kunden entschiede
 98. [Kunde 14.12.] Neues IRo-Designsystem aus dem Layout der Website: Unterlagen im Ordner `designsystem/` (Farben,
     Schrift, Raster, Komponenten, Bewegung, Logos, Entscheide, tokens.json). Form F-3: das Repository ist die Quelle,
     das Artifact «Design System» die Ansicht. Umfang U-2 (Kunde 14.12.): das System deckt alles ab (Web, Office, Druck,
-    Video), Word-, PowerPoint- und uebrige Office-Vorlagen werden aber erst separat angepasst. Offen: Office-CD (C-1
-    ersetzen / C-2 parallel). Status: in Arbeit
+    Video), Word-, PowerPoint- und uebrige Office-Vorlagen werden aber erst separat angepasst. Office-CD C-1 (Kunde 14.12.): das neue System
+    (Inter, Signal Green #25C77A) ersetzt das alte Office-CD (Century Gothic, #00B51A), Vorlagen folgen separat.
+    Status: in Arbeit (Artifact)
 
 ### Bewusst anders (kein Handlungsbedarf, nur bestaetigen)
 - Prozentzahl in Signal Green statt gedaempftem Weiss. Fuellfarbe der Buttons Signal Green statt Weiss.
