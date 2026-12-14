@@ -46,6 +46,7 @@ neues IRo-Designsystem. Nur gelesen und zusammengestellt, an der Website wurde n
 7. **Pflege**: Jeder neue Designentscheid geht zuerst ins Designsystem, dann in Website und Vorlagen.
 
 ## Entscheide fuer Schritt 1 (Kuerzel)
-- Umfang: U-1 nur digital (Website, Folien) · U-2 alles (auch Word, Brief, Druck, Video)
+- Umfang: entschieden 14.12.2026, U-2 alles (Web, Office, Druck, Video). Die Office-Vorlagen (Word, PowerPoint
+  und weitere) werden erst separat angepasst, nicht in diesem Schritt.
 - Office-CD: C-1 neues System ersetzt das alte (Inter, #25C77A ueberall) · C-2 beide parallel
 - Form: entschieden 14.12.2026, F-3 beides (Repo ist die Quelle, das Artifact die Ansicht)
