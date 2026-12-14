@@ -1,0 +1,39 @@
+:root {
+  --black: #111418;
+  --white: #ffffff;
+  --light: #E7FFF2;
+  --raised: #B7F3D0;
+  --accent: #25C77A;
+  --steel: #707981;
+  --fg: #111418;
+  --link-hover-dark: #B7F3D0;    /* Textlinks auf dunklem Grund: Fresh Mint beim Hover (Kundenregel 09.10.2026) */
+  --link-hover-light: #25C77A;   /* Textlinks auf hellem Grund: Signal Green beim Hover */
+
+  --on-inverse-muted: rgba(255,255,255,.55);
+  --on-inverse-faint: rgba(255,255,255,.52);
+  --on-inverse-meta: rgba(255,255,255,.60);
+  --border-on-inverse: rgba(255,255,255,.40);
+  --border-on-inverse-subtle: rgba(255,255,255,.30);
+
+  --on-muted-label: rgba(17,20,24,.64);   /* Go-Live 20.11.2026: .58 lag auf Fresh Mint bei 4,2:1, jetzt mind. 5,1:1 (WCAG AA) */
+  --on-muted-meta: rgba(17,20,24,.68);
+  --border-on-muted: rgba(17,20,24,.40);
+
+  --scrim-from: rgba(17,20,24,0);
+  --scrim-to: rgba(17,20,24,.2);
+
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --ease-entrance: cubic-bezier(.2, 0, 0, 1);
+
+  --leading-display: .95;
+  --leading-body: 1.2;
+  --tracking-nav: -.01em;   /* 18.10.2026: Versalien entfernt (Kundenentscheid), Labels in normaler Gross-/Kleinschreibung */
+  --header-height: 4.0625rem;
+  --section-title: 3.4375rem;
+  --button-radius: .125rem;
+
+  --mk-bg: #fff;
+  --mk-bd: rgba(255,255,255,.4);
+  --rule: rgba(255,255,255,.3);
+}
